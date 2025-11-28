@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Projects Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Student Projects Gallery</h1>
+            <p>Showcasing amazing work from talented students</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+            <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+            <button class="filter-btn" data-filter="ai">AI/ML</button>
+            <button class="filter-btn" data-filter="game">Game Development</button>
+            <button class="filter-btn" data-filter="other">Other</button>
+        </div>
+
+        <!-- Search -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search projects...">
+            <i class="fas fa-search"></i>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projectsGrid" class="projects-grid">
+            <!-- Projects will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Add Project Form -->
+        <div class="add-project-section">
+            <h2>Add Your Project</h2>
+            <form id="projectForm" class="project-form">
+                <div class="form-group">
+                    <input type="text" id="projectName" placeholder="Project Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="studentName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <select id="projectCategory" required>
+                        <option value="">Select Category</option>
+                        <option value="web">Web Development</option>
+                        <option value="mobile">Mobile Apps</option>
+                        <option value="ai">AI/ML</option>
+                        <option value="game">Game Development</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="projectDescription" placeholder="Project Description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <input type="url" id="projectImage" placeholder="Image URL">
+                </div>
+                <div class="form-group">
+                    <input type="url" id="projectLink" placeholder="Project URL (optional)">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="technologies" placeholder="Technologies used (comma separated)">
+                </div>
+                <button type="submit" class="submit-btn">Add Project</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent">
+                <!-- Modal content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
